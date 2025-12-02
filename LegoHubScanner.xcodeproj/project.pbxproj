@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		C4BB07EE2ED38039004AA5BB /* SmartBotKitLWP in Frameworks */ = {isa = PBXBuildFile; productRef = C4BB07ED2ED38039004AA5BB /* SmartBotKitLWP */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		C4BB07C32ED15196004AA5BB /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -30,7 +34,7 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		C4BB07D42ED15196004AA5BB /* Exceptions for "LegoHubScanner" folder in "LegoHubScanner" target */ = {
+		C4BB07E62ED249A6004AA5BB /* Exceptions for "LegoHubScanner" folder in "LegoHubScanner" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
@@ -43,7 +47,7 @@
 		C4BB07AE2ED15194004AA5BB /* LegoHubScanner */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				C4BB07D42ED15196004AA5BB /* Exceptions for "LegoHubScanner" folder in "LegoHubScanner" target */,
+				C4BB07E62ED249A6004AA5BB /* Exceptions for "LegoHubScanner" folder in "LegoHubScanner" target */,
 			);
 			path = LegoHubScanner;
 			sourceTree = "<group>";
@@ -65,6 +69,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C4BB07EE2ED38039004AA5BB /* SmartBotKitLWP in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +130,7 @@
 			);
 			name = LegoHubScanner;
 			packageProductDependencies = (
+				C4BB07ED2ED38039004AA5BB /* SmartBotKitLWP */,
 			);
 			productName = LegoHubScanner;
 			productReference = C4BB07AC2ED15194004AA5BB /* LegoHubScanner.app */;
@@ -208,6 +214,9 @@
 			);
 			mainGroup = C4BB07A32ED15194004AA5BB;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C4BB07EC2ED38039004AA5BB /* XCRemoteSwiftPackageReference "lwp" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = C4BB07AD2ED15194004AA5BB /* Products */;
 			projectDirPath = "";
@@ -292,11 +301,14 @@
 				DEVELOPMENT_TEAM = 8G7W6WCEM9;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = LegoHubScanner/Info.plist;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "This application connects to Lego Technic Hubs over Bluetooth";
+				INFOPLIST_KEY_NSBluetoothWhileInUseUsageDescription = "This application connects to Lego Technic Hubs over Bluetooth.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -305,12 +317,15 @@
 				PRODUCT_BUNDLE_IDENTIFIER = net.cockleburr.LegoHubScanner;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = "1,2,7";
 			};
 			name = Debug;
 		};
@@ -324,11 +339,14 @@
 				DEVELOPMENT_TEAM = 8G7W6WCEM9;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = LegoHubScanner/Info.plist;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "This application connects to Lego Technic Hubs over Bluetooth";
+				INFOPLIST_KEY_NSBluetoothWhileInUseUsageDescription = "This application connects to Lego Technic Hubs over Bluetooth.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -337,12 +355,15 @@
 				PRODUCT_BUNDLE_IDENTIFIER = net.cockleburr.LegoHubScanner;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = "1,2,7";
 			};
 			name = Release;
 		};
@@ -591,6 +612,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C4BB07EC2ED38039004AA5BB /* XCRemoteSwiftPackageReference "lwp" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/bwake2012/lwp.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C4BB07ED2ED38039004AA5BB /* SmartBotKitLWP */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C4BB07EC2ED38039004AA5BB /* XCRemoteSwiftPackageReference "lwp" */;
+			productName = SmartBotKitLWP;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = C4BB07A42ED15194004AA5BB /* Project object */;
 }

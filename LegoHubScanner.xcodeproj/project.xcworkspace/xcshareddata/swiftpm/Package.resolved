@@ -1,0 +1,15 @@
+{
+  "originHash" : "cad1f3fc310b4488d22e1611682930b4013bf5dfbf7d9377b70170d0def1c5b2",
+  "pins" : [
+    {
+      "identity" : "lwp",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/bwake2012/lwp.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "0a84ed3b9a69b999f3c6d2275d7d5d2f13f7dd9d"
+      }
+    }
+  ],
+  "version" : 3
+}
