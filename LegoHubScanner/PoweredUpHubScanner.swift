@@ -6,8 +6,6 @@
 // Using Swift 6.0
 // Running on macOS 26.1
 //
-// 
-//
 
 import SmartBotKitLWP
 

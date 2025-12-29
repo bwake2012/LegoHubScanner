@@ -309,7 +309,7 @@ class ViewController: UIViewController {
         rightSpinControl.$value
             .sink { [weak self] (value: Int8) in
                 guard let self else { return }
-                self.statusLabel.text = "Left spin:\(self.leftSpinControl.value) Right spin:\(value)"
+                self.statusLabel.text = "Right spin:\(self.leftSpinControl.value) Right spin:\(value)"
                 updateSpeedB(valueB: value)
             }
             .store(in: &cancellables)
